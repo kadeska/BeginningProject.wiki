@@ -1,0 +1,16 @@
+# Welcome to the BeginningProject wiki! 
+***
+
+This is a place where I write about my learning of C++ and OpenGL. This includes but not limited to; useful information, links to useful websites, tips and tricks... 
+
+
+***
+Useful links: 
+* [C++ Documentation](https://devdocs.io/cpp/)
+* [GLFW Website](https://www.glfw.org/)
+* [VCPKG Website](https://vcpkg.io/en/index.html)
+* [Learn C++ (codecademy)](www.codecademy.com/courses/learn-c-plus-plus)
+
+
+***
+Other useful information about C++:
