@@ -5,7 +5,7 @@ This is a place where I write about my learning of C++ and OpenGL. This includes
 
 
 ***
-Useful links: 
+# Useful links: 
 * [C++ Documentation](https://devdocs.io/cpp/)
 * [GLFW Website](https://www.glfw.org/)
 * [VCPKG Website](https://vcpkg.io/en/index.html)
@@ -13,4 +13,4 @@ Useful links:
 
 
 ***
-Other useful information about C++:
+# Other useful information about C++:
