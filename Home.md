@@ -11,7 +11,9 @@ This is a place where I write about my learning of C++ and OpenGL. This includes
 * [GLFW](https://www.glfw.org/)
 * [GLEW](http://glew.sourceforge.net/)
 * [VCPKG Website](https://vcpkg.io/en/index.html)
-* [Learn C++ codecademy](www.codecademy.com/courses/learn-c-plus-plus)
+* [Learn C Plus Plus codecademy](www.codecademy.com/courses/learn-c-plus-plus)
+
+
 
 ***
 Check out my [website!](https://testingsite01.netlify.app/index.html) I am learning HTML as well and I will eventually make my website a blog post place for me to show off my C++ development project. 
